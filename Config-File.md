@@ -10,6 +10,7 @@ The scripts in this repo rely on the [config.yml](https://github.com/WarcraftPri
 | `sims.x.builds` | indicates whether this folder of sims should use the talent builds defined above |
 | `sims.x.steps` | this indicates to the aggregation script how to group profiles for the json charts |
 | `sims.x.files` | list of files that house sim data, this allows you to cleanly break up sim files to sim |
+| `sims.x.lookupType` | indicates how to lookup the id. Options are: `item` or `spell`. Items are looked up in the sim files, spells are lookup in in the [spell_ids.py](https://github.com/WarcraftPriests/sl-shadow-priest/blob/master/internal/spell_ids.py) file. |
 | `compositeWeights` | define the weights to use for composite sims, matches var names in [internal/weights.py](https://github.com/WarcraftPriests/sl-shadow-priest/blob/master/internal/weights.py) |
 | `singleTargetWeights` | define the weights to use for ST sims, matches var names in [internal/weights.py](https://github.com/WarcraftPriests/sl-shadow-priest/blob/master/internal/weights.py) |
 | `simcBuild` | build to use when submitting the sim to raidbots |
